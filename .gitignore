@@ -1,0 +1,44 @@
+# Python environment & cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local binaries & models (too large for GitHub)
+llama_cpp/
+models/
+*.gguf
+*.zip
+
+# Generated subtitles, caches & fallback outputs
+output/
+*.en.ass
+*.en.srt
+*.bn.ass
+*.bn.srt
+*.sfx.ass
+*.sfx.srt
+*.ja.json
+*.tr.json
+*.en.tr.json
+*.bn.tr.json
+*.tmp
+
+# Video / audio files
+*.mp4
+*.mkv
+*.webm
+*.avi
+*.mov
+*.wav
+*.mp3
+*.flac
+
+# Secrets / local notes / OS junk
+.env
+*.local
+how to use.txt
+.DS_Store
+Thumbs.db
+desktop.ini
